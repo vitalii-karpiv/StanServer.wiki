@@ -4,7 +4,7 @@
 * color
 * shape
 * material
-* supplierId
+* supplierId (array)
 
 # Functional specification
 
