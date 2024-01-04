@@ -1,12 +1,16 @@
 # Properties
 
-* order number
-* Costumer name
-* Created
+* id
+* customerId
+* createdDate
+* endDate
+* netIncome
+* productionCost
 * total (сума замовлення)
-* status
+* state
 * assignee
 * manager
+* note
 
 # Functional requirements
 
