@@ -4,6 +4,7 @@
 * color
 * shape
 * material
+* supplierId
 
 # Functional specification
 
