@@ -5,6 +5,8 @@
 * shape
 * material
 * supplierId (array)
+* price
+* note
 
 # Functional specification
 
