@@ -1,6 +1,6 @@
 # Measurment unit
 
-* millimetr
+* millimeter
 
 # OrderState
 
